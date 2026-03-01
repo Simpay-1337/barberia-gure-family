@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gure Family Barber Studio | Bilbao</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            <img src="img/logo_transparente.png" alt="Gure Family Barber Studio">
+        </div>
+        <ul class="nav-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#ubicacion">Ubicación</a></li>
+        </ul>
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <section id="inicio" class="hero" style="background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('img/fondo.jpeg') center/cover;">
+        <div class="hero-content">
+            <h1>Gure Family Barber Studio</h1>
+            <p>Mucho más que un corte, una experiencia.</p>
+            <a href="https://wa.me/34624585531" class="btn-primary" target="_blank">Reserva tu cita</a>
+        </div>
+    </section>
+
+    <section id="nosotros" class="about">
+        <div class="about-text">
+            <h2>Estilo Urbano en Bilbao</h2>
+            <p>En Gure Family fusionamos el arte de la barbería clásica con las tendencias más actuales. Relájate, tómate una bebida de cortesía y echa una partida en nuestra zona gamer mientras esperas.</p>
+        </div>
+        <div class="about-images">
+            <img src="img/nintendo.jpeg" alt="Zona Gamer Nintendo Switch">
+            <img src="img/arcade.jpeg" alt="Máquina Arcade Clásica">
+        </div>
+    </section>
+
+    <section id="servicios" class="services">
+        <h2>Nuestros Servicios</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>Corte y Barba</h3>
+                <p>Diseño, corte y desvanecido.</p>
+            </div>
+            <div class="service-card">
+                <h3>Cejas</h3>
+                <p>Diseño y corte preciso.</p>
+            </div>
+            <div class="service-card">
+                <h3>Tratamientos</h3>
+                <p>Capilares y faciales para el mejor cuidado.</p>
+            </div>
+            <div class="service-card">
+                <h3>Color</h3>
+                <p>Efectos, tinte y retoques.</p>
+            </div>
+        </div>
+        <div class="promo-banner">
+            <h3>🎁 Promoción Especial</h3>
+            <p>"Cada 9 cortes el 10 es GRATIS"<br>Bebida de cortesía por cada corte.</p>
+        </div>
+    </section>
+
+    <section id="galeria" class="about" style="flex-direction: column;">
+        <h2>Nuestras Instalaciones</h2>
+        <div class="about-images" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); width: 100%; gap: 15px;">
+            <img src="img/sillamoto.jpeg" alt="Silla de barbero y moto" style="object-fit: cover; height: 300px;">
+            <img src="img/herramientas.jpeg" alt="Herramientas de barbería" style="object-fit: cover; height: 300px;">
+            <img src="img/silla.jpeg" alt="Silla de barbero clásica" style="object-fit: cover; height: 300px;">
+            <img src="img/lavado.jpeg" alt="Zona de lavado" style="object-fit: cover; height: 300px;">
+        </div>
+    </section>
+
+    <section id="ubicacion" class="contact">
+        <h2>Encuéntranos</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3 style="color: #d4af37; margin-bottom: 15px; font-size: 1.8rem;">Gure Family Barber Studio</h3>
+                <p><i class="fas fa-map-marker-alt" style="width: 25px; color: #d4af37;"></i> Calle Licenciado Poza 8, Bilbao</p>
+                <p><i class="fas fa-clock" style="width: 25px; color: #d4af37;"></i> Lunes a Sábado: 10 am - 21 pm<br>
+                <span style="margin-left: 25px;">Festivos: 10 am - 21 pm</span></p>
+                <p><i class="fas fa-phone" style="width: 25px; color: #d4af37;"></i> +34 624 58 55 31</p>
+                
+                <div class="social-links-new">
+                    <a href="https://www.instagram.com/barberia.bilbao.gurefamily" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.tiktok.com/@barberiaourfamily" target="_blank" title="TikTok"><i class="fab fa-tiktok"></i></a>
+                    <a href="https://wa.me/34624585531" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <div class="contact-map-btn">
+                <i class="fas fa-map-marked-alt" style="font-size: 4rem; color: #d4af37; margin-bottom: 15px;"></i>
+                <h3 style="margin-bottom: 10px; font-size: 1.5rem;">¿No sabes cómo llegar?</h3>
+                <p style="margin-bottom: 25px; color: #aaa;">Encuentra la ruta más rápida desde tu ubicación actual.</p>
+                <a href="https://maps.google.com/?cid=10963460615661681596&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNl" class="btn-primary" target="_blank" rel="noopener noreferrer" style="display: inline-block;">
+                    <i class="fas fa-directions" style="margin-right: 8px;"></i> Abrir en Google Maps
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <a href="https://wa.me/34624585531" class="float-whatsapp" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

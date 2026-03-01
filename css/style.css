@@ -1,0 +1,408 @@
+:root {
+    --bg-dark: #121212;
+    --bg-light: #1e1e1e;
+    --accent: #d4af37; /* Dorado basado en las letras de tu flyer */
+    --text: #f5f5f5;
+}
+
+* {
+    html {
+        /* Esta línea es la magia para que el menú fijo no tape los títulos */
+        scroll-padding-top: 120px; 
+    }
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* Aplicamos Montserrat como texto general por defecto */
+    font-family: 'Montserrat', sans-serif; 
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text);
+    overflow-x: hidden;
+}
+
+/* Aplicamos Cinzel a todos los títulos y botones para dar el toque elegante */
+h1, h2, h3, .nav-links a, .btn-primary {
+    font-family: 'Cinzel', serif;
+}
+
+/* Navegación */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    background-color: rgba(18, 18, 18, 0.95);
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+
+/* --- ESTILOS ACTUALIZADOS PARA EL LOGO --- */
+
+/* Contenedor del logo */
+/* Contenedor del logo */
+.logo {
+    display: flex;
+    align-items: center;
+    height: 80px; /* Reducimos la caja para que el menú no sea tan gordo */
+}
+
+/* Imagen del logo */
+.logo img {
+    display: block;
+    height: 100%; 
+    width: auto;   
+    transform: scale(1.2); /* Un tamaño perfecto, grande pero controlado */
+    margin-top: -5px; /* Ajuste suave */
+    filter: drop-shadow(0px 2px 4px rgba(255, 255, 255, 0.3));
+    transition: transform 0.3s ease; 
+}
+
+.logo img:hover {
+    transform: scale(1.25);
+}   
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin: 0 15px;
+}
+
+.nav-links a {
+    color: var(--text);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--accent);
+}
+
+.burger {
+    display: none;
+    cursor: pointer;
+}
+
+.burger div {
+    width: 25px;
+    height: 3px;
+    background-color: var(--text);
+    margin: 5px;
+    transition: all 0.3s ease;
+}
+
+/* Inicio / Hero */
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('ruta-a-tu-foto-fondo.jpg') center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    color: var(--accent);
+    margin-bottom: 10px;
+}
+
+.btn-primary {
+    display: inline-block;
+    padding: 15px 30px;
+    background-color: var(--accent);
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 20px;
+    border-radius: 5px;
+    transition: transform 0.3s;
+}
+
+.btn-primary:hover {
+    transform: scale(1.05);
+}
+
+/* Secciones Generales */
+section {
+    padding: 120px 5% 80px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: var(--accent);
+}
+
+/* Nosotros */
+.about {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    background-color: var(--bg-light);
+}
+
+.about-text, .about-images {
+    flex: 1;
+}
+
+.about-images {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.about-images img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Servicios */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* Servicios - Tarjetas base */
+.service-card {
+    background-color: var(--bg-light);
+    padding: 40px 30px;
+    text-align: center;
+    border-radius: 10px;
+    border: 1px solid #333;
+    border-bottom: 3px solid var(--accent);
+    transition: transform 0.4s ease, box-shadow 0.4s ease, border-color 0.4s ease;
+    cursor: default;
+}
+
+/* Efecto al pasar el cursor (Hover) */
+.service-card:hover {
+    transform: translateY(-15px); /* Hace que la tarjeta "flote" hacia arriba */
+    box-shadow: 0 15px 30px rgba(212, 175, 55, 0.15); /* Sombra dorada suave */
+    border-color: var(--accent); /* Ilumina todo el borde en dorado */
+}
+
+/* Ajuste sutil para los iconos o títulos dentro de la tarjeta al hacer hover */
+.service-card:hover h3 {
+    color: #fff; /* Hace que el título resalte aún más */
+    transition: color 0.3s ease;
+}
+
+.service-card p {
+    font-weight: 300; /* Texto más fino y elegante */
+    line-height: 1.6;
+    margin-top: 10px;
+    color: #ccc;
+}
+
+.promo-banner {
+    margin-top: 40px;
+    text-align: center;
+    padding: 20px;
+    background: linear-gradient(45deg, #222, #111);
+    border: 1px solid var(--accent);
+    border-radius: 10px;
+}
+
+.promo-banner h3 {
+    color: var(--accent);
+}
+
+/* Contacto y Ubicación Actualizado */
+.contact-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    background-color: var(--bg-light);
+    padding: 40px;
+    border-radius: 10px;
+    border: 1px solid #333;
+}
+
+.contact-info {
+    flex: 1;
+    text-align: left;
+    font-size: 1.1rem;
+    line-height: 2;
+}
+
+.social-links-new {
+    text-align: left;
+    margin-top: 25px;
+}
+
+.social-links-new a {
+    color: var(--text);
+    font-size: 2.2rem;
+    margin-right: 25px;
+    transition: color 0.3s;
+}
+
+.social-links-new a:hover {
+    color: var(--accent);
+}
+
+.contact-map-btn {
+    flex: 1;
+    text-align: center;
+    background: #111;
+    padding: 40px 30px;
+    border-radius: 10px;
+    border: 1px dashed var(--accent); /* Un borde punteado dorado que le da toque urbano */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.contact-map-btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+}
+
+@media screen and (max-width: 768px) {
+    .contact-container {
+        flex-direction: column;
+        padding: 20px;
+    }
+    .contact-info {
+        text-align: center;
+    }
+    .social-links-new {
+        text-align: center;
+    }
+    .social-links-new a {
+        margin: 0 15px;
+    }
+}
+
+.social-links {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.social-links a {
+    color: var(--text);
+    font-size: 2rem;
+    margin: 0 15px;
+    transition: color 0.3s;
+}
+
+.social-links a:hover {
+    color: var(--accent);
+}
+
+/* Botón WhatsApp Flotante */
+.float-whatsapp {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #25d366;
+    color: white;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 35px;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+    z-index: 100;
+    transition: transform 0.3s;
+    text-decoration: none;
+}
+
+.float-whatsapp:hover {
+    transform: scale(1.1);
+}
+
+/* =========================================
+   DISEÑO PARA MÓVILES Y TABLETS
+   ========================================= */
+   @media screen and (max-width: 768px) {
+    /* 1. Ajustes del Menú y Logo para no ocupar tanta pantalla */
+    .logo {
+        height: 60px; /* Logo un poco más pequeño en móvil */
+    }
+    .logo img {
+        transform: scale(1.1); /* Reducimos la escala para móvil */
+        margin-top: 0;
+    }
+
+    /* 2. Comportamiento del Menú Desplegable */
+    .nav-links {
+        position: absolute;
+        right: 0px;
+        height: 100vh;
+        top: 80px; /* Ajustado al nuevo alto del logo */
+        background-color: rgba(18, 18, 18, 0.98);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        transform: translateX(100%);
+        transition: transform 0.5s ease-in;
+    }
+    .nav-links li { margin: 25px 0; }
+    .nav-links-active { transform: translateX(0%); }
+    .burger { display: block; }
+
+    /* 3. Ajuste de Textos y Espacios */
+    section {
+        padding: 90px 5% 50px; /* Menos espacio vacío en móvil */
+    }
+    .hero h1 { 
+        font-size: 2.2rem; /* Título principal adaptable */
+        line-height: 1.2;
+        margin-bottom: 15px;
+    }
+    h2 { font-size: 2rem; }
+
+    /* 4. Estructura de Secciones (de lado a lado a una debajo de otra) */
+    .about { flex-direction: column; }
+    .about-images { 
+        grid-template-columns: 1fr; /* Una foto debajo de otra en lugar de 2 columnas */
+    }
+    
+    /* 5. Ajustes de la sección de Contacto y Mapas */
+    .contact-container {
+        flex-direction: column;
+        padding: 20px;
+    }
+    .contact-info {
+        text-align: center;
+    }
+    .social-links-new {
+        text-align: center;
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+    }
+    .social-links-new a {
+        margin: 0;
+    }
+    .contact-map-btn {
+        padding: 30px 15px; /* Menos relleno lateral para que el botón quepa bien */
+    }
+    .contact-map-btn h3 { font-size: 1.3rem; }
+    
+    /* Ajuste de botón flotante de WhatsApp para que no estorbe */
+    .float-whatsapp {
+        bottom: 20px;
+        right: 20px;
+        width: 50px;
+        height: 50px;
+        font-size: 30px;
+    }
+}
